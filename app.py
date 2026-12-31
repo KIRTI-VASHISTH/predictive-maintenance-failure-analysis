@@ -68,6 +68,9 @@ def load_models():
     threshold = float(joblib.load(THRESHOLD_PATH))
     return rf_model, if_model, threshold
 
+# Load models once
+rf_model, if_model, threshold = load_models()
+
 
 st.title("⚙️ Predictive Maintenance Dashboard")
 st.caption(
